@@ -5,7 +5,13 @@ del equipo pueda trabajar desde el primer día. Mantened la firma.
 """
 
 from config import MODEL, TEMPERATURE
+import time
+from dotenv import load_dotenv
+from google import genai
+from google.genai import types
 
+load_dotenv()
+client = genai.Client()
 
 def llamar_llm(
     prompt: str,
@@ -22,12 +28,31 @@ def llamar_llm(
     TODO (B, D2): sustituir el stub por la llamada real a Gemini (google-genai),
     con la clave cargada desde .env y midiendo latencia y tokens.
     """
-    metricas = {
-        "elapsed_ms": 0,
-        "prompt_tokens": None,
-        "output_tokens": None,
-        "total_tokens": None,
-    }
+    
     if json_mode:
-        return "{}", metricas
-    return f"[stub {model}] Respuesta de prueba a un prompt de {len(prompt)} caracteres.", metricas
+        tipo = "application/json"
+    else:
+        tipo = "text/plain"
+
+    opciones = types.GenerateContentConfig(
+        temperature=temperature,
+        response_mime_type=tipo,
+    )
+
+    inicio = time.time()
+    respuesta = client.models.generate_content(
+        model=model,
+        contents=prompt,
+        config=opciones,
+    )
+    fin = time.time()
+
+    uso = respuesta.usage_metadata
+    metricas = {
+        "elapsed_ms": int((fin - inicio) * 1000),
+        "prompt_tokens": uso.prompt_token_count,
+        "output_tokens": uso.candidates_token_count,
+        "total_tokens": uso.total_token_count,
+    }
+
+    return respuesta.text, metricas
