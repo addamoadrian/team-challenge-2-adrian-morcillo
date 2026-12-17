@@ -2,32 +2,31 @@
 
 ## Caso de uso
 
-TODO: describe en 2–3 frases qué hace vuestro asistente para empleados nuevos de Bridge SA y qué **no** hace.
+Hemos hecho un asistente para los que acaban de entrar en TheBridge SA. Les resuelve dudas del día a día con los documentos de la empresa y les prepara la lista de cosas que tienen que hacer cada día. Lo que no puede hacer es hablar de sueldos, atender a gente de fuera o inventarse una política. Si no lo sabe,les manda a onboarding@bridgesa.exampl
 
 ## ¿Por qué un LLM de texto y no otra familia de modelo?
 
-TODO: justificad en 2–3 frases por qué el problema pide un LLM generativo de texto (entrada y salida en lenguaje natural o JSON, documentación cambiante, sin datos etiquetados) y no un clasificador, un modelo de embeddings solo o un modelo de imagen/voz. Indicad si alguna parte se resuelve **sin modelo** (p. ej. las reglas de rechazo).
+Porque un LLM es un modelo de ia especializado en lenguaje, no ibamos a poner un VLM que no tiene sentido. Hemos cogido un LLM generico como Gemini y mediante reglas lo hemos convertido en un asistente personalizado
 
 ## Modelo recomendado para producción
 
-TODO: nombre del modelo Gemini para **chat en tiempo real**.
+gemini-3.5-flash-lite
 
 ## Modelo alternativo (opcional)
 
-TODO: si usáis otro modelo para generar checklists en batch, indicad cuál y por qué.
+gemini-3.6-flash para los checklists que no tienen prisa. No lo hemos probado todavía
 
 ## Trade-off principal
 
-TODO: qué ganáis y qué perdéis (latencia, calidad, fidelidad a docs, coste en tokens).
+Lite contesta en menos de un segundo el otro tarda unos seis y gasta menos de la mitad de tokens. Lo que perdemos es muy poco: 103 puntos sobre 120, frente a 107 del otro. Además, el grande tampoco es perfecto, porque tambien invento algun dato
 
 ## ¿Qué pasaría si duplicáramos el tráfico?
 
-TODO: reflexión cualitativa (tokens × volumen, sin calcular precio exacto).
+Pues que gastaríamos el doble de tokens, y mucho más con el modelo grande, que gasta más en cada consulta. Además, con la cuota gratis nos quedaríamos cortos enseguida, así que habría que pasar a pagar
 
 ## Riesgo o condición
 
-TODO: en qué caso **no** usaríais ese modelo o qué validaríais antes de desplegar.
+Antes de pasarlo a prod. tendríamos que hacer muchas mas pruebas, ya que cada vez el prompt-injection es peor
 
 ## Bonus (opcional) · Resumen del historial
 
-TODO: si la conversación supera los 4 turnos, ¿resumiríais los turnos antiguos con el propio LLM en lugar de descartarlos? Explicad qué ganáis (contexto largo con pocos tokens) y qué arriesgáis (coste de una llamada extra, pérdida de detalle, datos sensibles en el resumen). Si lo implementáis, enseñad un ejemplo.
