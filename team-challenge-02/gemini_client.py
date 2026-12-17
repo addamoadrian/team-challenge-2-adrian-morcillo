@@ -11,7 +11,7 @@ from google import genai
 from google.genai import types
 
 load_dotenv()
-client = genai.Client()
+client = genai.Client(http_options=types.HttpOptions(timeout=60000))
 
 def llamar_llm(
     prompt: str,
@@ -28,7 +28,7 @@ def llamar_llm(
     TODO (B, D2): sustituir el stub por la llamada real a Gemini (google-genai),
     con la clave cargada desde .env y midiendo latencia y tokens.
     """
-    
+
     if json_mode:
         tipo = "application/json"
     else:

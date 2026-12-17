@@ -30,7 +30,7 @@ def buscar_empleado(empleado_id: str) -> dict:
 
 palabras_vacias = ["qué", "que", "cómo", "como", "cuál", "cual", "dónde", "donde",
                    "cuándo", "cuando", "uno", "una", "los", "las", "del", "por",
-                   "para", "con", "mis", "tengo", "puedo", "hay"]
+                   "para", "con", "mis", "tengo", "puedo", "hay","día", "dia", "días", "dias", "hoy", "hacer", "voy", "tercer"]
 
 def sacar_palabras(texto):
     texto = texto.lower()
@@ -42,7 +42,7 @@ def sacar_palabras(texto):
     return palabras
 
 def puntuar_doc(doc, palabras, empleado):
-    texto = doc["titulo"].lower() + " " + " ".join(doc["tags"]).lower()
+    texto = doc["titulo"].lower() + " " + " ".join(doc["tags"]).lower() + " " + doc["cuerpo"].lower()
     puntos = 0
     for palabra in palabras:
         if palabra in texto:
@@ -81,6 +81,9 @@ def seleccionar_contexto(consulta: str, empleado: dict, dia: int) -> tuple[list[
     docs = []
     for par in docs_con_puntos[:MAX_DOCS]:
         docs.append(par[1])
+
+    if len(docs) == 0 and ("hoy" in consulta.lower() or "día" in consulta.lower()):
+        docs = docs_checklist(empleado, dia)[:MAX_DOCS]
 
     faq_con_puntos = []
     for faq in cargar_faq():

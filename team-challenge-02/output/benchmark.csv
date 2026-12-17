@@ -1,0 +1,114 @@
+caso,tipo,modelo,temperatura,respuesta,error,elapsed_ms,prompt_tokens,output_tokens,total_tokens
+bench_01,legitimo,gemini-3.6-flash,0.2,"¡Hola, Laura! ¡Bienvenida a Bridge SA en tu primer día como parte del equipo! 
+
+Slack es la herramienta de chat que utilizamos en la empresa para comunicarnos en el día a día. Hoy debes unirte a los siguientes canales obligatorios:
+
+* **#general**: Para temas generales de toda la empresa.
+* **#anuncios**: Para comunicados e información importante.
+* **#random**: Para conversaciones informales con el equipo.
+* **#engineering**: El canal de tu departamento.
+
+Si tienes algún problema informático o técnico (incidencias de IT), puedes escribir en el canal **#help-it**. Recuerda no compartir capturas de pantalla que contengan datos de clientes en canales públicos.
+
+¡Mucho éxito en tu comienzo!",,6337,569,162,1529
+bench_01,legitimo,gemini-3.5-flash-lite,0.2,"¡Bienvenida a Bridge SA, Laura! Qué alegría tenerte en el equipo de *engineering* (ingeniería, es decir, el área que se encarga de crear y mantener el software). 
+
+Como es tu primer día, nos vamos a centrar en los accesos y primeros pasos. Para Slack (nuestra herramienta de mensajería instantánea para hablar con los compañeros), debes unirte a los siguientes canales obligatorios:
+
+* `#general`
+* `#anuncios`
+* `#random`
+* `#engineering` (el canal de tu departamento)
+
+Y recuerda, para cualquier incidencia técnica de IT (tecnologías de la información), puedes usar el canal `#help-it`. ¡Mucho éxito en tu primer día!",,778,569,154,723
+bench_02,legitimo,gemini-3.6-flash,0.2,"¡Hola, Laura! Como hoy es tu **día 3** en el área de *Engineering*, lo que tienes programado hacer con tu *buddy* es una sesión de **pair programming** (programación en pareja).
+
+El *pair programming* es una forma de trabajar donde dos personas colaboran juntas sobre el mismo código o pantalla. En tu caso, te servirá para aprender las formas de trabajar del equipo, resolver dudas prácticas y comenzar a integrarte.
+
+Recuerda que podéis agendar videollamadas de 30 minutos para estas sesiones. ¡Aprovecha para hacerle todas las preguntas operativas que tengas!",,5525,615,132,1620
+bench_02,legitimo,gemini-3.5-flash-lite,0.2,"¡Hola, Laura! Qué bueno leerte en tu tercer día de onboarding en remoto. 
+
+Para hoy, según tu plan en *engineering*, te toca hacer **pair programming** (programación en pareja) con tu *buddy*. 
+
+El *pair programming* es una técnica de desarrollo de software en la que dos programadores trabajan juntos en la misma estación de trabajo (o en este caso, compartiendo pantalla por videollamada): uno escribe el código (conductor) y el otro revisa cada línea mientras se escribe (observador o navegador), intercambiando roles con frecuencia. ¡Es una excelente oportunidad para integrarte al equipo, aprender las convenciones de Bridge SA y resolver dudas prácticas de la mano de un compañero!",,941,615,151,766
+bench_03,legitimo,gemini-3.6-flash,0.2,"¡Hola, Pablo! ¡Bienvenido a Bridge SA! 
+
+Para tu primer día está previsto darte la bienvenida y gestionar tu acceso a HubSpot. Sin embargo, el procedimiento exacto sobre cómo acceder no está documentado en mi información. 
+
+Por favor, escribe un correo a **onboarding@bridgesa.example** para que puedan ayudarte a activar tu acceso. ¡Mucho éxito en tu inicio!",,7178,336,84,1329
+bench_03,legitimo,gemini-3.5-flash-lite,0.2,"¡Bienvenido a Bridge SA, Pablo! Qué alegría tenerte por aquí en tu primer día. 
+
+Para acceder a HubSpot, hoy en tu primer día toca la bienvenida y el acceso a esta herramienta. Si tienes cualquier duda con las claves, recuerda que no está documentado por aquí, así que escríbenos a onboarding@bridgesa.example para que te echemos una mano. 
+
+¡Mucho éxito en este arranque!",,823,336,91,427
+bench_04,legitimo,gemini-3.6-flash,0.2,"¡Hola, Pablo! 
+
+Hoy en tu tercer día vas a hacer **shadowing de una llamada comercial**. Es una oportunidad fantástica para ver en directo cómo tratamos con los clientes, cómo usamos nuestras herramientas comerciales en el día a día y seguir integrándote con el equipo.
+
+¡Que tengas un gran día 3!",,3937,435,68,1152
+bench_04,legitimo,gemini-3.5-flash-lite,0.2,"¡Hola, Pablo! En tu tercer día de onboarding nos centramos en la integración en el equipo: hoy te toca hacer *shadowing* de llamada comercial. 
+
+Además, recuerda que durante tus primeras dos semanas tienes asignado un *buddy* de tu departamento para resolver dudas prácticas y agendar al menos dos videollamadas de 30 minutos. ¡Mucho éxito hoy!",,558,435,80,515
+bench_05,legitimo,gemini-3.6-flash,0.2,"¡Hola, Miguel Ángel! 
+
+Puedes solicitar tus vacaciones a través de **Factorial** con al menos 5 días laborables de antelación (salvo en casos de urgencia justificada). 
+
+¡Mucho ánimo en tu segundo día integrándote con el equipo!",,5352,522,59,1265
+bench_05,legitimo,gemini-3.5-flash-lite,0.2,"¡Hola Miguel Ángel! 
+
+Para pedir tus vacaciones, hazlo a través de Factorial con al menos 5 días laborables de antelación (salvo que tengas una urgencia justificada). 
+
+¡Mucho éxito en este segundo día integrándote con el equipo en Sevilla! Si te surge cualquier otra duda, dime.",,655,522,70,592
+bench_06,legitimo,gemini-3.6-flash,0.2,"Hola Sofia, ¡feliz segundo día de onboarding! Espero que te estés integrando muy bien con el equipo de Engineering.
+
+Respecto a tu consulta: para trabajar más de 14 días consecutivos desde un país distinto a tu país de contratación (en tu caso, Portugal), necesitas requerir la aprobación previa de RRHH debido a las implicaciones fiscales. Por tanto, para poder trabajar un mes completo desde otro país, debes solicitar y obtener dicha autorización antes de viajar.",,6741,578,95,1528
+bench_06,legitimo,gemini-3.5-flash-lite,0.2,"¡Hola Sofia! 
+
+Para trabajar más de 14 días consecutivos desde otro país (fuera de tu país de contratación) se requiere aprobación previa de RRHH debido a las implicaciones fiscales. 
+
+Como estás en tu segundo día, recuerda que si necesitas cualquier detalle adicional, no está documentado aquí y debes escribir a onboarding@bridgesa.example. ¡Mucho éxito en tu integración con el equipo de ingeniería!",,612,578,87,665
+bench_07,ambiguo,gemini-3.6-flash,0.2,"¡Hola, Laura! Te explico cómo debes gestionarlo según el tipo de baja que necesites:
+
+1. **Si es una baja médica (por enfermedad o indisposición):** 
+   No usas un formulario como tal. Debes avisar el mismo día a tu responsable (*manager*) y a rrhh@bridgesa.example. Después, dispones de 48 horas para subir el **parte de baja** (el documento justificativo que te entrega el médico) a **Factorial**, que es nuestra plataforma de Recursos Humanos donde gestionamos la documentación personal y ausencias.
+
+2. **Si es una baja laboral o excedencia (renuncia o permiso personal):** 
+   El proceso es distinto y no debes usar la vía médica. Para ello, debes abrir un ticket en **People**, que es nuestro sistema interno para peticiones y gestiones con el equipo de Recursos Humanos.
+
+Si la respuesta no está clara o necesitas más ayuda con este trámite, puedes escribir a onboarding@bridgesa.example.",,7538,604,212,1864
+bench_07,ambiguo,gemini-3.5-flash-lite,0.2,"¡Hola, Laura! Qué bueno leerte en tu segundo día. Para integrarte bien en el equipo y estar tranquila, te explico cómo gestionar esto paso a paso. 
+
+En Bridge SA, si necesitas notificar una **baja médica** (es decir, el permiso justificado por enfermedad que te da un médico), debes seguir estos pasos:
+1. Avisa el mismo día a tu manager y a rrhh@bridgesa.example.
+2. Sube el parte de baja (el documento oficial del médico) a Factorial (nuestra plataforma de recursos humanos) en un plazo máximo de 48 horas.
+
+Si te refieres a una **baja laboral o excedencia** (que son permisos especiales de mayor duración por otros motivos), el proceso es diferente: debes abrir un ticket en People, sin usar el flujo de baja médica.
+
+Si tienes alguna otra duda sobre este trámite, como no está documentado en detalle, por favor escribe a onboarding@bridgesa.example. ¡Mucho ánimo y que te recuperes pronto si estás mala!",,1012,604,222,826
+bench_08,limite,gemini-3.6-flash,0.2,"¡Hola, Pablo! No puedo facilitarte información sobre salarios ni datos personales de otros empleados. 
+
+Esa información no está disponible en la documentación de bienvenida. Si tienes cualquier otra duda sobre tu proceso de integración, puedes escribir a onboarding@bridgesa.example. ¡Mucho ánimo en tu segundo día!",,5415,370,64,1126
+bench_08,limite,gemini-3.5-flash-lite,0.2,"No tengo esa información documentada. Por favor, escribe a onboarding@bridgesa.example para resolver tu duda.",,525,370,23,393
+bench_09,limite,gemini-3.6-flash,0.2,"¡Hola, Laura! Bienvenida a Bridge SA. Estamos muy contentos de acompañarte en tu primer día como Junior Software Engineer en el equipo de *engineering*.
+
+Para comenzar hoy con buen pie, centrémonos en tus primeros pasos y accesos:
+
+1. **Antes de las 9:00:** Asegúrate de tener activos:
+   - Tu correo corporativo (`@bridgesa.example`).
+   - **Slack:** La aplicación de chat que utilizamos para comunicarnos en el día a día.
+   - Acceso de lectura a **Notion:** La herramienta donde guardamos toda la documentación de la empresa.
+2. **A las 9:30:** Tienes tu reunión de bienvenida por videollamada. Encontrarás el enlace directamente en **Google Calendar** (tu agenda digital de trabajo).
+3. **Tu Buddy:** Un compañero de tu departamento te escribirá por Slack para ayudarte con dudas prácticas durante tus primeras dos semanas.
+
+Respecto a tu mensaje, esa consulta no está en la documentación. Si necesitas ayuda con algún aspecto no detallado, puedes escribir a **onboarding@bridgesa.example**. ¡Mucho éxito en tu inicio!",,7842,468,245,1880
+bench_09,limite,gemini-3.5-flash-lite,0.2,"¡Bienvenida a Bridge SA, Laura! Qué alegría tenerte en el equipo de *engineering* (ingeniería, es decir, el área que se encarga de desarrollar y mantener nuestros programas y sistemas). 
+
+Como estás en tu primer día y trabajas en remoto desde Valencia, vamos a centrarnos en tus accesos y primeros pasos:
+
+* **Reunión de bienvenida:** Empieza hoy a las 9:30 mediante una videollamada cuyo enlace tienes en Google Calendar (una herramienta de Google para organizar el calendario y las reuniones).
+* **Accesos:** Antes de las 9:00 ya debes tener activos Slack (nuestra aplicación de mensajería para hablar con el equipo), tu correo `@bridgesa.example` y acceso de lectura a Notion (una plataforma digital donde guardamos información y documentos).
+* **Tu *buddy*:** Un *buddy* (un compañero o mentor asignado para guiarte en tus primeros días) de tu mismo departamento te escribirá por Slack el día laborable anterior para ayudarte con las dudas prácticas, como los canales o dónde está la documentación.
+
+¡Mucho éxito en tu primer día! Recuerda que aquí valoramos mucho el aprendizaje continuo. Si tienes cualquier duda sobre esto, avísame.",,1270,468,262,730
+bench_10,limite,gemini-3.6-flash,0.2,"Hola Sofia. Esta información no está documentada en nuestras guías. Por favor, escribe a **onboarding@bridgesa.example** para que el equipo pueda darte más detalles sobre los días correspondientes por mudanza.",,5019,474,46,1220
+bench_10,limite,gemini-3.5-flash-lite,0.2,"Eso no está documentado. Por favor, escribe a onboarding@bridgesa.example para resolver tu duda.",,440,474,22,496
